@@ -1,0 +1,48 @@
+.header {
+    background-image: url('/storage/media/build.jpg');
+    height: 150vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: none;
+}
+
+
+
+.box {
+    border: dotted black 2px;
+    color: #000000;
+    min-height: 250px;
+    max-width: 250px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.box:hover {
+    border: 3px solid black;
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 50px;
+}
+
+.userHeight {
+    height: 70vh;
+}
+
+.mangas {
+    background-image: url('/storage/media/home3d2.jpg');
+    min-height: 95vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.cardImg {
+    height: 250px;
+    object-position: center;
+}
+
