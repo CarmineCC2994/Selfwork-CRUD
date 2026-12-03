@@ -18,6 +18,7 @@
         <p class="card-text small text-secondary mb-3">
             {{ \Illuminate\Support\Str::limit($article->content, 38) }}
         </p>
+        <p>Creato da: {{ $article->user?->name ?? 'Autore non disponibile' }}</p>
 
         <div class="mt-auto d-flex gap-2">
             <a href="{{ route('articles.show', $article) }}" class="btn btn-primary btn-sm">
@@ -25,9 +26,11 @@
             </a>
 
             @auth
-                <a href="{{ route('articles.edit', $article) }}" class="btn btn-primary btn-sm">
-                    Modifica ricambio
-                </a>
+                @if ($article->user_id == Auth::id())
+                    <a href="{{ route('articles.edit', $article) }}" class="btn btn-primary btn-sm">
+                        Modifica ricambio
+                    </a>
+                @endif
             @endauth
         </div>
     </div>

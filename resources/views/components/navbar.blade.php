@@ -21,7 +21,6 @@
                         href="{{ route('homepage') }}">Home</a>
                 </li>
 
-               
                 @if (Route::has('aboutUs'))
                     <li class="nav-item">
                         <a class="nav-link {{ request()->routeIs('aboutUs') ? 'active' : '' }}"
@@ -46,22 +45,27 @@
                             <a class="dropdown-item {{ request()->routeIs('articles.index') ? 'active' : '' }}"
                                 href="{{ route('articles.index') }}">Tutti i ricambi</a>
                         </li>
-                        <li>
-                            <a class="dropdown-item {{ request()->routeIs('articles.create') ? 'active' : '' }}"
-                                href="{{ route('articles.create') }}">Aggiungi ricambio</a>
-                        </li>
+                        @auth
+                            <li>
+                                <a class="dropdown-item {{ request()->routeIs('articles.create') ? 'active' : '' }}"
+                                    href="{{ route('articles.create') }}">Aggiungi ricambio</a>
+                            </li>
+                        @endauth
                     </ul>
                 </li>
 
                 @auth
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle {{ request()->routeIs('userPanel') ? 'active' : '' }}"
+                        <a class="nav-link dropdown-toggle {{ request()->routeIs('user.profile') ? 'active' : '' }}"
                             href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Ciao, {{ Auth::user()->name }}
                         </a>
                         <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            @if (Route::has('userPanel'))
-                                <li><a class="dropdown-item" href="{{ route('userPanel') }}">Profilo</a></li>
+                            @if (Route::has('user.profile'))
+                                <li>
+                                    <a class="dropdown-item {{ request()->routeIs('user.profile') ? 'active' : '' }}"
+                                        href="{{ route('user.profile') }}">Profilo personale</a>
+                                </li>
                             @endif
                             <li>
                                 <a class="dropdown-item" href="#"

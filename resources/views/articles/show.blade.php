@@ -32,8 +32,11 @@
                 <div class="{{ $article->img ? 'col-md-7' : 'col-12' }}">
                     <div class="card-body p-4 d-flex flex-column h-100">
                         <h1 class="h3 card-title mb-2">{{ $article->title }}</h1>
+                        <p class="text-muted mb-1">
+                            <strong>Produttore:</strong> {{ $article->author }}
+                        </p>
                         <p class="text-muted mb-3">
-                            <strong>Produttore / Autore:</strong> {{ $article->author }}
+                            <strong>Creato da:</strong> {{ $article->user?->name ?? 'Autore non disponibile' }}
                         </p>
 
                         <hr>
@@ -51,20 +54,22 @@
                             </small>
 
                             @auth
-                                <div class="d-flex gap-2">
-                                    <a href="{{ route('articles.edit', $article) }}" class="btn btn-warning btn-sm">
-                                        Modifica
-                                    </a>
+                                @if ($article->user_id == Auth::id())
+                                    <div class="d-flex gap-2">
+                                        <a href="{{ route('articles.edit', $article) }}" class="btn btn-warning btn-sm">
+                                            Modifica
+                                        </a>
 
-                                    <form action="{{ route('articles.destroy', $article) }}" method="POST"
-                                        onsubmit="return confirm('Vuoi davvero eliminare questo ricambio 3D?');">
-                                        @csrf
-                                        @method('DELETE')
-                                        <button type="submit" class="btn btn-danger btn-sm">
-                                            Elimina
-                                        </button>
-                                    </form>
-                                </div>
+                                        <form action="{{ route('articles.destroy', $article) }}" method="POST"
+                                            onsubmit="return confirm('Vuoi davvero eliminare questo ricambio 3D?');">
+                                            @csrf
+                                            @method('DELETE')
+                                            <button type="submit" class="btn btn-danger btn-sm">
+                                                Elimina
+                                            </button>
+                                        </form>
+                                    </div>
+                                @endif
                             @endauth
                         </div>
                     </div>

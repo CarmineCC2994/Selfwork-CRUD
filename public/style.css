@@ -1,5 +1,5 @@
 .header {
-    background-image: url('/storage/media/build.jpg');
+    background-image: url('/storage/media/bellabella.webp');
     height: 150vh;
     background-position: center;
     background-repeat: no-repeat;
@@ -46,3 +46,12 @@
     object-position: center;
 }
 
+.carinello{
+
+    background-image: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.78)), url('/storage/media/carinello.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 2.5rem 1rem;
+}

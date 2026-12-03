@@ -1,5 +1,5 @@
 <x-layout title="Tutti i ricambi 3D">
-    <div class="container py-5">
+    <div class="container py-5 carinello">
         <div class="text-center mb-4">
             <h1 class="display-5 fw-bold text-white">Tutti i ricambi 3D:</h1>
             @auth

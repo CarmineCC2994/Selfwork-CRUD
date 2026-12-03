@@ -8,53 +8,53 @@
                 </div>
             @endif
             
-            <div class="row justify-content-center mb-5">
+            <div class="row justify-content-center g-3 mb-5">
                 <!-- WHATSAPP -->
-                <div class="col-md-3 box d-flex flex-column justify-content-center align-items-center text-dark text-center">
+                <div class="col-12 col-md-3 box bg-dark bg-opacity-75 border border-light border-opacity-25 rounded p-3 d-flex flex-column justify-content-center align-items-center text-white text-center shadow">
                     <div class="row">
                         <div class="col-12">
-                            <i class="icon bi bi-whatsapp text-dark"></i>
+                            <i class="icon bi bi-whatsapp text-success"></i>
                         </div>
                     </div>
-                    <div class="row">
+                    <div class="row mt-2">
                         <div class="col-12">
-                            <p>Supporto ricambi su WhatsApp</p>
+                            <p class="mb-0">Supporto ricambi su WhatsApp</p>
                         </div>
                     </div>
                 </div>
                 
                 <!-- INSTAGRAM -->
-                <div class="col-md-3 box d-flex flex-column justify-content-center align-items-center text-dark text-center">
+                <div class="col-12 col-md-3 box bg-dark bg-opacity-75 border border-light border-opacity-25 rounded p-3 d-flex flex-column justify-content-center align-items-center text-white text-center shadow">
                     <div class="row">
                         <div class="col-12">
-                            <i class="icon bi bi-instagram text-dark"></i>
+                            <i class="icon bi bi-instagram text-warning"></i>
                         </div>
                     </div>
-                    <div class="row">
+                    <div class="row mt-2">
                         <div class="col-12">
-                            <p>Seguici su Instagram</p>
+                            <p class="mb-0">Seguici su Instagram</p>
                         </div>
                     </div>
                 </div>
                 
                 <!-- FACEBOOK -->
-                <div class="col-md-3 box d-flex flex-column justify-content-center align-items-center text-dark text-center">
+                <div class="col-12 col-md-3 box bg-dark bg-opacity-75 border border-light border-opacity-25 rounded p-3 d-flex flex-column justify-content-center align-items-center text-white text-center shadow">
                     <div class="row">
                         <div class="col-12">
-                            <i class="icon bi bi-facebook text-dark"></i>
+                            <i class="icon bi bi-facebook text-info"></i>
                         </div>
                     </div>
-                    <div class="row">
+                    <div class="row mt-2">
                         <div class="col-12">
-                            <p>Seguici su Facebook</p>
+                            <p class="mb-0">Seguici su Facebook</p>
                         </div>
                     </div>
                 </div>
             </div>
             
             <div class="row justify-content-center">
-                <div class="col-12 col-md-6 bg-dark bg-opacity-75 p-4 rounded shadow text-white">
-                    <h2 class="text-center mb-2 text-color">Contattaci</h2>
+                <div class="col-12 col-md-6 bg-dark bg-opacity-75 border border-light border-opacity-25 p-4 rounded shadow text-white">
+                    <h2 class="text-center mb-2 text-white">Contattaci</h2>
                     <p class="text-center text-light text-opacity-75 small mb-4">
                         Hai dubbi sulla compatibilità di un ugello, hotend o estrusore? Scrivici.
                     </p>

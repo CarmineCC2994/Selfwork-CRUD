@@ -3,14 +3,14 @@
         <div class="container-fluid header">
             <div class="row h-100 justify-content-around align-items-center">
                 <div class="col-12 col-md-6">
-                    <h2 class="text-dark text-color text-center">Chi siamo</h2>
-                    <p class="text-dark text-color">
+                    <h2 class="text-white text-color text-center">Chi siamo</h2>
+                    <p class="text-white text-color">
                         Siamo un team di tecnici, maker e specialisti della stampa 3D. Il nostro store nasce con un obiettivo concreto: fornire ricambi affidabili, ugelli di precisione, hotend, estrusori e componenti meccanici testati sul campo per mantenere la tua stampante 3D sempre al massimo delle prestazioni. Che tu debba sostituire un componente usurato o fare un upgrade alla tua macchina, ti aiutiamo a trovare il pezzo giusto.
                     </p>
                 </div>
 
                 <div class="col-12 col-md-6 text-center">
-                    <img alt="Team 3D Spare Parts" class="img-fluid shadow rounded">
+                    <img src="{{ asset('storage/media/teamlabo.webp') }}" alt="Team 3D Spare Parts" class="img-fluid shadow rounded">
                 </div>
             </div>
         </div>

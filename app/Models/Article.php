@@ -2,6 +2,8 @@
 
 namespace App\Models;
 
+use App\Models\User;
+
 use Illuminate\Database\Eloquent\Model;
 
 class Article extends Model
@@ -11,5 +13,12 @@ class Article extends Model
         'author',
         'content',
         'img',
+        'user_id'
     ];
+    
+    public function user()
+    {
+return $this->belongsTo(User::class);
+
+    }
 }

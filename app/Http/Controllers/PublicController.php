@@ -70,5 +70,10 @@ class PublicController extends Controller
     {
         return view('user.panel', ['user' => Auth::user()]);
     }
+
+    public function profile()
+{
+    return view('user.profile');
+}
 }
 
